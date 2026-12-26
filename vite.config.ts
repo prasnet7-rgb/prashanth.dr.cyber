@@ -19,7 +19,7 @@ function resolveBasePath(): string {
 
 export default defineConfig(() => {
   return {
-    base: resolveBasePath(),
+    \`base:'/prashanth.dr.cyber/',\`
     plugins: [
       react(),
       tailwindcss(),
